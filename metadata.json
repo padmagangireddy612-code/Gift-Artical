@@ -1,0 +1,6 @@
+{
+  "name": "Maison Velaire",
+  "description": "Curated luxury gift hampers, personalized keepsakes, artisanal home fragrances, and refined gift articles wrapped with signature silk ribbons and handwritten notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
